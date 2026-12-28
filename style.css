@@ -1,11 +1,24 @@
 
 h1{
- color: white;
+ color: blue;
 
  font-size: 40px;
 
 }
+h2{
+   color: blueviolet;
 
+   font-size: 30px;
+}
+h3{
+   color: white;
+   font-size : 30px;
+}
+
+h4{
+   font-size: 30px;
+   font-family: Georgia;
+}
  body{
     background-color: orange;
 
@@ -15,3 +28,20 @@ h1{
  .red{
     color:red
  }
+
+ .page{
+   background-color: red and blue;
+ }
+
+
+
+/* changing background for a specific part of the website */
+
+.changebackground{   
+background-color:lightblue;
+  
+
+}
+.page2{
+   background-color:orange;
+}
